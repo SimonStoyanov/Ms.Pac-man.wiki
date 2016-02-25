@@ -1,1 +1,1 @@
-![TITLE](https://github.com/SimonStoyanov/Ms.Pac-man/blob/master/Images/Ms.Pac-Man.jpg)
+![TITLE](https://github.com/SimonStoyanov/Ms.Pac-man/blob/master/Images/Ms.Pac-Man.png)
