@@ -3,7 +3,7 @@
 ***
 In Ms. Pac-man the player has to take the dots around the map while dodging the ghosts. If the player makes contact with the enemies it will lose lifes. But there are some big dots that revert the ghosts beheavour and allows the player to eat them, giving him extra puntuation. A ghost will respawn time after it has been eaten. You can also get extra points by eating fruits. 
 
-As the level increases, the game gets more difficult too. The time of the "blue state" is shorter and the ghosts become faster.  
+As the level increases, the game gets more difficult. The time of the "blue state" is shorter and the ghosts become faster.  
 ***
 Team:
 * Simon Stoyanov: [https://github.com/SimonStoyanov](https://github.com/SimonStoyanov)
