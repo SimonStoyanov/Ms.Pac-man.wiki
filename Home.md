@@ -12,4 +12,4 @@ Team:
 * Guillem Sunyer-Management: [https://github.com/Guillemsc](https://github.com/Guillemsc)
 
 ***
-![SCREENSHOT]()
+![SCREENSHOT](http://static2.gamespot.com/uploads/scale_super/gamespot/images/2006/262/753236-935658_20060920_001.jpg)
