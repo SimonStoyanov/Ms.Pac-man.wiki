@@ -6,10 +6,10 @@ In Ms. Pac-man the player has to take the dots around the map while dodging the 
 As the level increases, the game gets more difficult. The time of the "blue state" is shorter and the ghosts become faster.  
 ***
 Team:
-* Simon Stoyanov-Code: [https://github.com/SimonStoyanov](https://github.com/SimonStoyanov)
+* Simon Stoyanov-Code & Managment: [https://github.com/SimonStoyanov](https://github.com/SimonStoyanov)
 * Arnau Junoy-QA: [https://github.com/Ultrarider](https://github.com/Ultrarider)
 * Francesc Ripoll-Design: [https://github.com/FrancescRipoll](https://github.com/FrancescRipoll)
-* Guillem Sunyer-Management: [https://github.com/Guillemsc](https://github.com/Guillemsc)
+* Guillem Sunyer-Code & Managment: [https://github.com/Guillemsc](https://github.com/Guillemsc)
 
 ***
 ![SCREENSHOT](http://static2.gamespot.com/uploads/scale_super/gamespot/images/2006/262/753236-935658_20060920_001.jpg)
