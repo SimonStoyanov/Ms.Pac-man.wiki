@@ -12,4 +12,4 @@ Team:
 * Guillem Sunyer-Management: [https://github.com/Guillemsc](https://github.com/Guillemsc)
 
 ***
-![SCREENSHOT](https://github.com/SimonStoyanov/Ms.Pac-man/blob/master/Images/Screenshot.png)
+![SCREENSHOT]()
